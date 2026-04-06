@@ -1,0 +1,20 @@
+MongoDB connection failed. Check your MONGO_URI, Atlas network access, and local DNS settings.
+MongoNetworkError: connect ETIMEDOUT 159.41.229.164:27017
+    at TLSSocket.<anonymous> (C:\Users\ABC\Downloads\BookBuy\BookBuy\backend\node_modules\mongodb\lib\cmap\connect.js:286:44)
+    at Object.onceWrapper (node:events:623:26)
+    at TLSSocket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errorLabelSet: Set(1) { 'ResetPool' },
+  beforeHandshake: false,
+  connectionGeneration: 0,
+  [cause]: Error: connect ETIMEDOUT 159.41.229.164:27017
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16) {
+    errno: -4039,
+    code: 'ETIMEDOUT',
+    syscall: 'connect',
+    address: '159.41.229.164',
+    port: 27017
+  }
+}
